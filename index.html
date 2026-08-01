@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="تطبيق ELORA Wellness & Beauty لحجز البيلاتس واليوغا والأظافر والمساج والحمام المغربي والشعر">
+  <title>ELORA | Wellness & Beauty</title>
+  
+  
+  <style type="text/css">@font-face {font-family:Tajawal;font-style:normal;font-weight:400;src:url(/cf-fonts/s/tajawal/5.2.7/arabic/400/normal.woff2);unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC,U+102E0-102FB,U+10E60-10E7E,U+10EC2-10EC4,U+10EFC-10EFF,U+1EE00-1EE03,U+1EE05-1EE1F,U+1EE21-1EE22,U+1EE24,U+1EE27,U+1EE29-1EE32,U+1EE34-1EE37,U+1EE39,U+1EE3B,U+1EE42,U+1EE47,U+1EE49,U+1EE4B,U+1EE4D-1EE4F,U+1EE51-1EE52,U+1EE54,U+1EE57,U+1EE59,U+1EE5B,U+1EE5D,U+1EE5F,U+1EE61-1EE62,U+1EE64,U+1EE67-1EE6A,U+1EE6C-1EE72,U+1EE74-1EE77,U+1EE79-1EE7C,U+1EE7E,U+1EE80-1EE89,U+1EE8B-1EE9B,U+1EEA1-1EEA3,U+1EEA5-1EEA9,U+1EEAB-1EEBB,U+1EEF0-1EEF1;font-display:swap;}@font-face {font-family:Tajawal;font-style:normal;font-weight:400;src:url(/cf-fonts/s/tajawal/5.2.7/latin/400/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:Tajawal;font-style:normal;font-weight:500;src:url(/cf-fonts/s/tajawal/5.2.7/latin/500/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:Tajawal;font-style:normal;font-weight:500;src:url(/cf-fonts/s/tajawal/5.2.7/arabic/500/normal.woff2);unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC,U+102E0-102FB,U+10E60-10E7E,U+10EC2-10EC4,U+10EFC-10EFF,U+1EE00-1EE03,U+1EE05-1EE1F,U+1EE21-1EE22,U+1EE24,U+1EE27,U+1EE29-1EE32,U+1EE34-1EE37,U+1EE39,U+1EE3B,U+1EE42,U+1EE47,U+1EE49,U+1EE4B,U+1EE4D-1EE4F,U+1EE51-1EE52,U+1EE54,U+1EE57,U+1EE59,U+1EE5B,U+1EE5D,U+1EE5F,U+1EE61-1EE62,U+1EE64,U+1EE67-1EE6A,U+1EE6C-1EE72,U+1EE74-1EE77,U+1EE79-1EE7C,U+1EE7E,U+1EE80-1EE89,U+1EE8B-1EE9B,U+1EEA1-1EEA3,U+1EEA5-1EEA9,U+1EEAB-1EEBB,U+1EEF0-1EEF1;font-display:swap;}@font-face {font-family:Tajawal;font-style:normal;font-weight:700;src:url(/cf-fonts/s/tajawal/5.2.7/arabic/700/normal.woff2);unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC,U+102E0-102FB,U+10E60-10E7E,U+10EC2-10EC4,U+10EFC-10EFF,U+1EE00-1EE03,U+1EE05-1EE1F,U+1EE21-1EE22,U+1EE24,U+1EE27,U+1EE29-1EE32,U+1EE34-1EE37,U+1EE39,U+1EE3B,U+1EE42,U+1EE47,U+1EE49,U+1EE4B,U+1EE4D-1EE4F,U+1EE51-1EE52,U+1EE54,U+1EE57,U+1EE59,U+1EE5B,U+1EE5D,U+1EE5F,U+1EE61-1EE62,U+1EE64,U+1EE67-1EE6A,U+1EE6C-1EE72,U+1EE74-1EE77,U+1EE79-1EE7C,U+1EE7E,U+1EE80-1EE89,U+1EE8B-1EE9B,U+1EEA1-1EEA3,U+1EEA5-1EEA9,U+1EEAB-1EEBB,U+1EEF0-1EEF1;font-display:swap;}@font-face {font-family:Tajawal;font-style:normal;font-weight:700;src:url(/cf-fonts/s/tajawal/5.2.7/latin/700/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:Tajawal;font-style:normal;font-weight:800;src:url(/cf-fonts/s/tajawal/5.2.7/latin/800/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:Tajawal;font-style:normal;font-weight:800;src:url(/cf-fonts/s/tajawal/5.2.7/arabic/800/normal.woff2);unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC,U+102E0-102FB,U+10E60-10E7E,U+10EC2-10EC4,U+10EFC-10EFF,U+1EE00-1EE03,U+1EE05-1EE1F,U+1EE21-1EE22,U+1EE24,U+1EE27,U+1EE29-1EE32,U+1EE34-1EE37,U+1EE39,U+1EE3B,U+1EE42,U+1EE47,U+1EE49,U+1EE4B,U+1EE4D-1EE4F,U+1EE51-1EE52,U+1EE54,U+1EE57,U+1EE59,U+1EE5B,U+1EE5D,U+1EE5F,U+1EE61-1EE62,U+1EE64,U+1EE67-1EE6A,U+1EE6C-1EE72,U+1EE74-1EE77,U+1EE79-1EE7C,U+1EE7E,U+1EE80-1EE89,U+1EE8B-1EE9B,U+1EEA1-1EEA3,U+1EEA5-1EEA9,U+1EEAB-1EEBB,U+1EEF0-1EEF1;font-display:swap;}</style>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <a class="brand" href="#home" aria-label="الرئيسية">
+      <img class="brand-logo" src="elora-logo.jpg" alt="شعار ELORA Wellness & Beauty">
+      <span class="brand-copy"><strong>ELORA</strong><small>WELLNESS &amp; BEAUTY</small></span>
+    </a>
+    <button class="menu-button" id="menuButton" type="button" aria-label="فتح القائمة">☰</button>
+    <nav id="mainNav">
+      <a href="#home">الرئيسية</a>
+      <a href="#departments">الأقسام</a>
+      <a href="#pilates">اشتراكات البيلاتس</a>
+      <button class="cart-button" id="openCartButton" type="button">السلة <span id="cartCount">0</span></button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <span class="tag">ELORA • WELLNESS &amp; BEAUTY</span>
+        <h1>مساحتكِ المتكاملة للعناية والتوازن</h1>
+        <p>تطبيق صالون نسائي يجمع البيلاتس واليوغا والعناية بالأظافر والمساج والحمام المغربي والشعر، مع اختيار الخدمة وإضافتها إلى سلة الحجز بسهولة.</p>
+        <div class="hero-actions">
+          <a class="primary-button" href="#departments">استكشفي الأقسام</a>
+          <a class="secondary-button" href="#pilates">اشتراكات البيلاتس</a>
+        </div>
+        <div class="features"><span>✓ خصوصية كاملة</span><span>✓ مختصات محترفات</span><span>✓ حجز سهل</span></div>
+      </div>
+      <div class="hero-panel">
+        <div class="hero-logo-lockup" aria-label="ELORA Wellness and Beauty">
+          <img class="hero-brand-logo" src="elora-logo.jpg" alt="شعار ELORA Wellness & Beauty">
+        </div>
+        <h2>كل ما تحتاجينه في مكان واحد</h2>
+        <p>اختاري القسم، اطلعي على الخدمات والأسعار، ثم أضيفي ما يناسبكِ إلى الحجز.</p>
+        <div class="stats"><div><strong>6</strong><span>أقسام</span></div><div><strong>25+</strong><span>خدمة</span></div><div><strong>5</strong><span>باقات بيلاتس</span></div></div>
+      </div>
+    </section>
+
+    <section class="section" id="departments">
+      <div class="section-heading"><span>خدماتنا</span><h2>اختاري القسم المناسب</h2><p>كل قسم يحتوي على خدماته الخاصة. قسم البيلاتس ينقلكِ مباشرة إلى الاشتراكات.</p></div>
+      <div class="departments-grid" id="departmentsGrid"></div>
+    </section>
+
+    <section class="pilates-section" id="pilates">
+      <div class="section-heading light"><span>قسم البيلاتس</span><h2>اختاري اشتراك البيلاتس</h2><p>باقات مرنة للمبتدئات والممارسات المنتظمات. اختاري الباقة وأضيفيها إلى سلة الحجز.</p></div>
+      <div class="pilates-benefits">
+        <span>تقوية عضلات الجذع</span><span>تحسين المرونة والتوازن</span><span>دعم وضعية الجسم</span><span>تعزيز التركيز والتحكم</span>
+      </div>
+      <div class="packages-grid" id="packagesGrid"></div>
+      <p class="health-note">تنبيه: عند وجود إصابة أو حمل أو حالة صحية مزمنة، يُنصح باستشارة مختصة صحية قبل بدء التمارين.</p>
+    </section>
+
+    <section class="services-section" id="servicesSection">
+      <div class="section-heading"><span id="servicesLabel">الخدمات</span><h2 id="servicesTitle">خدمات القسم</h2><p id="servicesDescription">اختاري الخدمة المناسبة وأضيفيها إلى سلة الحجز.</p></div>
+      <button class="back-button" id="backToDepartments" type="button">العودة إلى جميع الأقسام</button>
+      <div class="services-grid" id="servicesGrid"></div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-brand"><img class="footer-logo" src="elora-logo.jpg" alt="شعار ELORA Wellness & Beauty"><h3>ELORA</h3><small>WELLNESS &amp; BEAUTY</small><p>وجهتكِ للرياضة والجمال والاسترخاء.</p></div>
+    <div><strong>ساعات العمل</strong><p>السبت - الخميس: 9 صباحًا إلى 10 مساءً</p></div>
+    <div><strong>التواصل</strong><p>0500000000</p></div>
+    <p class="copyright">© <span id="currentYear"></span> ELORA Wellness &amp; Beauty</p>
+  </footer>
+
+  <div class="modal" id="cartModal" aria-hidden="true">
+    <div class="modal-overlay" data-close="cartModal"></div>
+    <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="cartTitle">
+      <button class="close-button" type="button" data-close="cartModal" aria-label="إغلاق">×</button>
+      <h2 id="cartTitle">سلة الحجز</h2>
+      <div id="cartItems"></div>
+      <div class="total"><span>الإجمالي</span><strong><span id="cartTotal">0</span> ر.س</strong></div>
+      <button class="primary-button full-width" id="checkoutButton" type="button">متابعة الحجز</button>
+    </div>
+  </div>
+
+  <div class="modal" id="bookingModal" aria-hidden="true">
+    <div class="modal-overlay" data-close="bookingModal"></div>
+    <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="bookingTitle">
+      <button class="close-button" type="button" data-close="bookingModal" aria-label="إغلاق">×</button>
+      <h2 id="bookingTitle">إكمال بيانات الحجز</h2>
+      <form id="bookingForm">
+        <div class="form-grid">
+          <label>الاسم الكامل<input id="customerName" type="text" required></label>
+          <label>رقم الجوال<input id="customerPhone" type="tel" inputmode="numeric" placeholder="05xxxxxxxx" required></label>
+          <label>تاريخ الموعد<input id="bookingDate" type="date" required></label>
+          <label>الوقت<select id="bookingTime" required><option value="">اختاري الوقت</option><option>09:00 صباحًا</option><option>11:00 صباحًا</option><option>01:00 مساءً</option><option>03:00 مساءً</option><option>05:00 مساءً</option><option>07:00 مساءً</option><option>09:00 مساءً</option></select></label>
+        </div>
+        <fieldset class="payment-methods"><legend>طريقة الدفع</legend><label><input type="radio" name="payment" value="card" checked> بطاقة بنكية</label><label><input type="radio" name="payment" value="apple"> Apple Pay</label><label><input type="radio" name="payment" value="arrival"> عند الوصول</label></fieldset>
+        <div class="demo-note">واجهة دفع تجريبية فقط، ولا تُرسل فيها بيانات مالية حقيقية.</div>
+        <div class="total"><span>المبلغ المطلوب</span><strong><span id="bookingTotal">0</span> ر.س</strong></div>
+        <button class="primary-button full-width" type="submit">تأكيد الحجز</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="modal" id="successModal" aria-hidden="true">
+    <div class="modal-overlay" data-close="successModal"></div>
+    <div class="modal-content success-content" role="dialog" aria-modal="true">
+      <button class="close-button" type="button" data-close="successModal" aria-label="إغلاق">×</button>
+      <div class="success-icon">✓</div><h2>تم تأكيد الحجز</h2><p id="successMessage"></p>
+      <button class="primary-button full-width" type="button" data-close="successModal">حسنًا</button>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
